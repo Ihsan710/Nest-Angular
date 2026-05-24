@@ -1,0 +1,11 @@
+import { Component, Input, input } from '@angular/core';
+
+@Component({
+  selector: 'app-itemcard',
+  imports: [],
+  templateUrl: './itemcard.html',
+  styleUrl: './itemcard.css',
+})
+export class Itemcard {
+  @Input() item:any;
+}

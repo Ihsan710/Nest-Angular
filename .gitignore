@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Angular cache and build outputs
+.angular/
+**/.angular/
+dist/
+**/dist/
+
+# IDE files
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
